@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>E E Sanico Teles</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f7f7f7;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0d47a1;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .logo-redonda {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+            border: 3px solid #ffffff;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+            margin-right: 20px;
+        }
+
+        .titulo-escola {
+            margin: 0;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #1565c0;
+        }
+
+        .inicio-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 25px;
+            padding: 40px 50px;
+            background: white;
+            margin: 30px auto;
+            max-width: 1050px;
+            border-radius: 14px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .texto-inicio {
+            width: 50%;
+        }
+
+        .texto-inicio h2 {
+            color: #0d47a1;
+            font-size: 1.9em;
+            border-left: 6px solid #0d47a1;
+            padding-left: 10px;
+        }
+
+        .imagem-inicio img {
+            width: 750px;
+            max-width: 350px;
+            height: 380px;
+            object-fit: cover;
+            border-radius: 14px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+            margin-left: 40px; 
+        }
+
+        section {
+            padding: 40px 50px;
+            background: white;
+            margin: 30px auto;
+            max-width: 1050px;
+            border-radius: 14px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+        }
+
+        section h2 {
+            color: #0d47a1;
+            font-size: 1.9em;
+            border-left: 6px solid #0d47a1;
+            padding-left: 10px;
+        }
+
+        footer {
+            background-color: #0d47a1;
+            color: #fff;
+            text-align: center;
+            padding: 12px;
+            margin-top: 40px;
+            font-size: 1em;
+            box-shadow: 0px -3px 10px rgba(0,0,0,0.3);
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                padding: 10px;
+            }
+
+            .logo-redonda {
+                margin-right: 0;
+                margin-bottom: 10px;
+                width: 75px;
+                height: 75px;
+            }
+
+            .titulo-header {
+                text-align: center;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 8px;
+                margin-top: 12px;
+            }
+
+            .inicio-flex {
+                flex-direction: column;
+                padding: 20px 20px;
+                text-align: center;
+            }
+
+            .texto-inicio, .imagem-inicio {
+                width: 100%;
+                margin: 0 auto;
+            }
+
+            .imagem-inicio img {
+                width: 100%;
+                max-width: 100%;
+                height: auto;
+                margin-left: 0;
+                border-radius: 14px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="logo sanico.jpg" class="logo-redonda">
+
+        <div class="titulo-header">
+            <h1 class="titulo-escola">Escola Estadual Sanico Teles</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="salas.html">Salas</a></li>
+                    <li><a href="calendario.html">Calendário Escolar</a></li>
+                    <li><a href="infraestrutura.html">Infraestrutura</a></li>
+                    <li><a href="matricula.html">Matrícula</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="inicio" class="inicio-flex">
+        <div class="texto-inicio">
+            <h2>Bem-vindos à nossa escola!</h2>
+            <p>A Escola Estadual Sanico Teles é um lugar de aprendizado, dedicação e sucesso dos nossos alunos.</p>
+            <p>Cada livro aberto é uma porta para um mundo que só você pode explorar! 💙</p>
+        </div>
+
+        <div class="imagem-inicio">
+            <img src="foto escola.png" alt="Entrada da Escola Sanico Teles">
+        </div>
+    </section>
+
+    <section id="historia">
+        <h2>História da Escola</h2>
+        <p>A Escola Estadual Sanico Teles, fundada no ano de 1982, oferece Ensino Fundamental, Ensino Médio, Ensino Médio Técnico Integrado e EJA, com foco na formação acadêmica dos alunos.
+        Contamos com uma equipe dedicada, promovendo projetos importantes como inclusão digital, oficinas de linguagens, esportes e educação ambiental. A escola valoriza o apoio psicopedagógico e a orientação educacional, criando um ambiente acolhedor e participativo. Ao longo dos seus mais de 30 anos, o Sanico Teles tem sido referência na região pela qualidade do ensino e compromisso com o desenvolvimento dos estudantes.</p>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p><strong>Endereço:</strong> Rua Olavo Marques de Azevedo, 181 - Centro</p>
+        <p><strong>Telefone:</strong> (35) 3471-2010</p>
+        <p><strong>Whatsapp:</strong> (35) 8802-5766</p>
+        <p><strong>Email:</strong> escola.56626@educacao.mg.gov.br</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Escola Estadual Sanico Teles</p>
+    </footer>
+
+</body>
+</html>

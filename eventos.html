@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>E E Sanico Teles - Eventos</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f7f7f7;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0d47a1;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .logo-redonda {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+            border: 3px solid #ffffff;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+            margin-right: 20px;
+        }
+
+        .titulo-escola {
+            margin: 0;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #1565c0;
+        }
+
+        section {
+            padding: 40px 50px;
+            background: white;
+            margin: 30px auto;
+            max-width: 1050px;
+            border-radius: 14px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+        }
+
+        h2 {
+            color: #005bbb;
+            text-align: center;
+            align-items: center;
+            font-size: 25px;
+        }
+
+        .corrida {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+            transition: 0.3s;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: scale(1.03);
+            box-shadow: 0px 6px 16px rgba(0,0,0,0.17);
+        }
+
+        .card img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+
+        .card p {
+            padding: 12px;
+            font-weight: bold;
+            margin: 0;
+            align-items: center;
+        }
+
+        .titulo-projetos {
+            text-align: center;
+            padding: 40px 20px;
+            background: linear-gradient(135deg, #dfeafc, #dfeafc);
+            color: black;
+            border-radius: 12px;
+            margin: 30px auto;
+            max-width: 900px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .titulo-projetos h1 {
+            color: #0d47a1;
+            font-size: 2em;
+            font-weight: bold;
+            padding-left: 10px;
+            text-align: center;
+            margin: 0 0 10px 0;
+        }
+
+        .titulo-projetos p {
+            margin: 0;
+            text-align: left;
+            text-align: center;
+            font-size: 1.1em;
+        }
+
+        footer {
+            background-color: #0d47a1;
+            color: #fff;
+            text-align: center;
+            padding: 12px;
+            margin-top: 40px;
+            font-size: 1em;
+            box-shadow: 0px -3px 10px rgba(0,0,0,0.3);
+        }
+
+        @media (max-width: 768px) {
+            header {
+                flex-direction: column;
+                padding: 10px;
+            }
+
+            .logo-redonda {
+                margin-right: 0;
+                margin-bottom: 10px;
+                width: 75px;
+                height: 75px;
+            }
+
+            nav ul {
+                gap: 8px;
+                margin-top: 12px;
+            }
+
+            section {
+                padding: 25px;
+            }
+
+            .titulo-projetos {
+                padding: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="logo sanico.jpg" class="logo-redonda">
+
+        <div class="titulo-header">
+            <h1 class="titulo-escola">Escola Estadual Sanico Teles</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="salas.html">Salas</a></li>
+                    <li><a href="calendario.html">Calendário Escolar</a></li>
+                    <li><a href="infraestrutura.html">Infraestrutura</a></li>
+                    <li><a href="matricula.html">Matrícula</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section class="titulo-projetos">
+        <h1>Conheça nossos principais projetos e atividades</h1>
+        <p>Projetos que inspiram, transformam e fortalecem nossa comunidade escolar.</p>
+    </section>
+
+    <section>
+        <h2>Corrida Escolar</h2>
+        <div class="corrida">
+            <div class="card"><img src="corrida.png"></div>
+            <div class="card"><img src="corrida2.png"></div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Interclasse</h2>
+        <div class="corrida">
+            <div class="card"><img src="image.png"><p>Futsal</p></div>
+            <div class="card"><img src="badminton.png"><p>Badminton</p></div>
+            <div class="card"><img src="basquete.png"><p>Basquete</p></div>
+            <div class="card"><img src="volei.png"><p>Vôlei</p></div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Feira do Conhecimento</h2>
+        <div class="corrida">
+            <div class="card"><img src="feira da leitura.png"><p>Feira de Leitura</p></div>
+            <div class="card"><img src="linha do tempo.png"><p>Linha do Tempo</p></div>
+            <div class="card"><img src="feira robotica.png"><p>Robótica</p></div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Escola Estadual Sanico Teles</p>
+    </footer>
+
+</body>
+</html>

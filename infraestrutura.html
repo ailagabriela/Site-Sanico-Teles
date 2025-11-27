@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Infraestrutura e Disciplinas - E E Sanico Teles</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Material+Icons" rel="stylesheet">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f7f7f7;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0d47a1;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .logo-redonda {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+            border: 3px solid #ffffff;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+            margin-right: 20px;
+        }
+
+        .titulo-escola {
+            margin: 0;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #1565c0;
+        }
+
+        section {
+            padding: 40px 50px;
+            background: white;
+            margin: 30px auto;
+            max-width: 1050px;
+            border-radius: 14px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+        }
+
+        section h2 {
+            color: #0d47a1;
+            font-size: 1.9em;
+            border-left: 6px solid #0d47a1;
+            padding-left: 10px;
+            margin-bottom: 20px;
+        }
+
+
+        ul.disciplinas {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        ul.disciplinas li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            padding: 10px 0;
+            border-bottom: 1px solid #ddd;
+            font-size: 16px;
+        }
+
+        ul.disciplinas li .material-icons {
+            color: #0d47a1;
+        }
+
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 20px;
+        }
+
+        .item {
+            background: #e9f0ff;
+            padding: 20px 10px;
+            border-radius: 12px;
+            text-align: center;
+            transition: 0.3s;
+            box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+        }
+
+        .item:hover {
+            background: #dbe7ff;
+            transform: translateY(-4px);
+        }
+
+        .item .material-icons {
+            font-size: 36px;
+            color: #0d47a1;
+            margin-bottom: 10px;
+        }
+
+        footer {
+            background-color: #0d47a1;
+            color: #fff;
+            text-align: center;
+            padding: 12px;
+            margin-top: 40px;
+            font-size: 1em;
+            box-shadow: 0px -3px 10px rgba(0,0,0,0.3);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="logo sanico.jpg" class="logo-redonda">
+
+        <div class="titulo-header">
+            <h1 class="titulo-escola">Escola Estadual Sanico Teles</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="salas.html">Salas</a></li>
+                    <li><a href="calendario.html">Calendário Escolar</a></li>
+                    <li><a href="infraestrutura.html">Infraestrutura</a></li>
+                    <li><a href="matricula.html">Matrícula</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+        <h2>Disciplinas Ofertadas</h2>
+
+        <ul class="disciplinas">
+            <li><span class="material-icons">check</span> Artes</li>
+            <li><span class="material-icons">check</span> Arquitetura e Manutenção de Computadores</li>
+            <li><span class="material-icons">check</span> Biologia</li>
+            <li><span class="material-icons">check</span> Ciências</li>
+            <li><span class="material-icons">check</span> Educação e Ambientalismo</li>
+            <li><span class="material-icons">check</span> Educação Física</li>
+            <li><span class="material-icons">check</span> Ensino Religioso</li>
+            <li><span class="material-icons">check</span> Estudos Orientados</li>
+            <li><span class="material-icons">check</span> Filosofia</li>
+            <li><span class="material-icons">check</span> Física</li>
+            <li><span class="material-icons">check</span> Geografia</li>
+            <li><span class="material-icons">check</span> Gestão de Tempo</li>
+            <li><span class="material-icons">check</span> História</li>
+            <li><span class="material-icons">check</span> HTML / CSS</li>
+            <li><span class="material-icons">check</span> Língua Estrangeira - Inglês</li>
+            <li><span class="material-icons">check</span> Língua Portuguesa</li>
+            <li><span class="material-icons">check</span> Lógica de Programação</li>
+            <li><span class="material-icons">check</span> Matemática</li>
+            <li><span class="material-icons">check</span> Noções de Robótica</li>
+            <li><span class="material-icons">check</span> Playlist Musical</li>
+            <li><span class="material-icons">check</span> Práticas Experimentais</li>
+            <li><span class="material-icons">check</span> Projeto de Vida</li>
+            <li><span class="material-icons">check</span> Química</li>
+            <li><span class="material-icons">check</span> Sociologia</li>
+            <li><span class="material-icons">check</span> Tecnologia e Inovação</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Infraestrutura</h2>
+
+        <div class="grid">
+
+            <div class="item"><span class="material-icons">accessible</span><span>Acessibilidade</span></div>
+            <div class="item"><span class="material-icons">restaurant</span><span>Alimentação</span></div>
+            <div class="item"><span class="material-icons">water_drop</span><span>Água filtrada</span></div>
+            <div class="item"><span class="material-icons">wc</span><span>Sanitários</span></div>
+            <div class="item"><span class="material-icons">menu_book</span><span>Biblioteca</span></div>
+            <div class="item"><span class="material-icons">computer</span><span>Láb. Informática</span></div>
+            <div class="item"><span class="material-icons">science</span><span>Láb. Ciências</span></div>
+            <div class="item"><span class="material-icons">sports_soccer</span><span>Quadra de Esportes</span></div>
+            <div class="item"><span class="material-icons">theaters</span><span>Auditório</span></div>
+            <div class="item"><span class="material-icons">groups</span><span>Sala dos Professores</span></div>
+            <div class="item"><span class="material-icons">local_dining</span><span>Refeitório</span></div>
+            <div class="item"><span class="material-icons">supervisor_account</span><span>Sala da Coordenação</span></div>
+            <div class="item"><span class="material-icons">assignment_ind</span><span>Secretaria</span></div>
+            <div class="item"><span class="material-icons">videocam</span><span>Projetores Multimídia</span></div>
+            <div class="item"><span class="material-icons">live_tv</span><span>TVs Educacionais</span></div>
+            <div class="item"><span class="material-icons">videocam</span><span>Câmeras de Segurança</span></div>
+            <div class="item"><span class="material-icons">fire_extinguisher</span><span>Extintores de Segurança</span></div>
+            <div class="item"><span class="material-icons">accessible_forward</span><span>Banheiro Adaptado</span></div>
+            <div class="item"><span class="material-icons">nature</span><span>Jardim</span></div>
+            <div class="item"><span class="material-icons">directions_bike</span><span>Bicicletário</span></div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Escola Estadual Sanico Teles</p>
+    </footer>
+
+</body>
+</html>

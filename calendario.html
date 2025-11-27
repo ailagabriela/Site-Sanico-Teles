@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Calendário Escolar - E. E. Sanico Teles</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f7f7f7;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0d47a1;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .logo-redonda {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+            border: 3px solid #ffffff;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+            margin-right: 20px;
+        }
+
+        .titulo-escola {
+            margin: 0;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #1565c0;
+        }
+
+        section {
+            padding: 40px 50px;
+            background: white;
+            margin: 30px auto;
+            max-width: 1050px;
+            border-radius: 14px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+        }
+
+        section h2 {
+            color: #0d47a1;
+            font-size: 1.9em;
+            border-left: 6px solid #0d47a1;
+            padding-left: 10px;
+        }
+
+        h3 {
+            color: #005bbb;
+            text-align: left;
+            align-items: center;
+            font-size: 25px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        th {
+            background-color: #0d47a1;
+            color: white;
+            padding: 10px;
+        }
+
+        td {
+            padding: 10px;
+        }
+
+        table, th, td {
+            border: 1px solid #ddd;
+        }
+
+        footer {
+            background-color: #0d47a1;
+            color: #fff;
+            text-align: center;
+            padding: 12px;
+            margin-top: 40px;
+            font-size: 1em;
+            box-shadow: 0px -3px 10px rgba(0,0,0,0.3);
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <img src="logo sanico.jpg" class="logo-redonda">
+
+        <div class="titulo-header">
+            <h1 class="titulo-escola">Escola Estadual Sanico Teles</h1>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="salas.html">Salas</a></li>
+                    <li><a href="calendario.html">Calendário Escolar</a></li>
+                    <li><a href="infraestrutura.html">Infraestrutura</a></li>
+                    <li><a href="matricula.html">Matrícula</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section>
+        <h2>Bimestres</h2>
+        <table>
+            <thead>
+                <tr><th>Bimestres</th><th>Início</th><th>Fim</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>1º Bimestre</td><td>05/02</td><td>14/04</td></tr>
+                <tr><td>2º Bimestre</td><td>22/04</td><td>04/07</td></tr>
+                <tr><td>3º Bimestre</td><td>11/07</td><td>30/09</td></tr>
+                <tr><td>4º Bimestre</td><td>01/10</td><td>17/12</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Horários de Almoço</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Horário</th>
+                    <th>Início</th>
+                    <th>Término</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr><td>Almoço Fundamental II</td><td>09:30</td><td>09:50</td></tr>
+                <tr><td>Almoço Ensino Médio</td><td>10:20</td><td>10:40</td></tr>
+                <tr><td>Almoço Técnico</td><td>13:05</td><td>14:10</td></tr>
+                <tr><td>Lanche da Tarde</td><td>15:50</td><td>16:00</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section>
+        <h2>Horários de Aula</h2>
+
+        <ul>
+            <h3>Ensino Médio Regular</h3>
+            <li>1º Horário: 07:15 até 07:50</li>
+            <li>2º Horário: 07:50 até 08:40</li>
+            <li>3º Horário: 08:40 até 09:30</li>
+            <li>4º Horário: 09:30 até 10:20</li>
+            <li>5º Horário: 10:40 até 11:25</li>
+            <li>6º Horário: 11:25 até 12:15</li>
+            <li>7º Horário: 12:15 até 13:05</li>
+
+            <h3>Ensino Médio Técnico</h3>
+            <li>1º Horário: 07:15 até 07:50</li>
+            <li>2º Horário: 07:50 até 08:40</li>
+            <li>3º Horário: 08:40 até 09:30</li>
+            <li>4º Horário: 09:30 até 10:20</li>
+            <li>5º Horário: 10:40 até 11:25</li>
+            <li>6º Horário: 11:25 até 12:15</li>
+            <li>7º Horário: 12:15 até 13:05</li>
+            <li>8º Horário: 14:10 até 15:00</li>
+            <li>9º Horário: 15:00 até 15:50</li>
+
+        </ul>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Escola Estadual Sanico Teles</p>
+    </footer>
+
+</body>
+</html>
+

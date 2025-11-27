@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variação de Salas</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            background-color: #f7f7f7;
+        }
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0d47a1;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .logo-redonda {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+            border: 3px solid #ffffff;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+            margin-right: 20px;
+        }
+
+        .titulo-escola {
+            margin: 0;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #1565c0;
+        }
+
+        h1 {
+            color: #0d47a1;
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .sala h3 {
+            color: #0d47a1;
+            text-align: left;
+            margin: 10px 0;
+            font-size: 1.4em;
+            font-weight: bold;
+        }
+
+        .salas-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+            max-width: 1100px;
+            margin: auto;
+            justify-items: center; 
+        }
+
+        .salas-container .sala:last-child,
+        .salas-container .sala:nth-last-child(2),
+        .salas-container .sala:nth-last-child(3) {
+            justify-self: center;
+        }
+
+        .sala {
+            background: #fff;
+            padding: 15px;
+            border-radius: 12px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.2s;
+            text-align: center;
+        }
+
+        .sala:hover {
+            transform: scale(1.03);
+        }
+
+        .sala img {
+            width: 100%;
+            max-width: 230px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+            display: block;
+            margin: 0 auto;
+        }
+
+        .sala p {
+            color: #555;
+            text-align: left;
+        }
+
+        footer {
+            background-color: #0d47a1;
+            color: #fff;
+            text-align: center;
+            padding: 12px;
+            margin-top: 40px;
+            font-size: 1em;
+            box-shadow: 0px -3px 10px rgba(0,0,0,0.3);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="logo sanico.jpg" class="logo-redonda">
+
+        <div class="titulo-header">
+            <h2 class="titulo-escola">Escola Estadual Sanico Teles</h2>
+
+            <nav>
+                <ul>
+                    <li><a href="index.html">Início</a></li>
+                    <li><a href="eventos.html">Eventos</a></li>
+                    <li><a href="cursos.html">Cursos</a></li>
+                    <li><a href="salas.html">Salas</a></li>
+                    <li><a href="calendario.html">Calendário Escolar</a></li>
+                    <li><a href="infraestrutura.html">Infraestrutura</a></li>
+                    <li><a href="matricula.html">Matrícula</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <h1>Salas da Escola</h1>
+
+    <div class="salas-container">
+
+        <div class="sala">
+            <img src="laboratorio.png">
+            <h3>Sala de Informática</h3>
+            <p>Espaço equipado com computadores para aulas de tecnologia e digitação.</p>
+        </div>
+
+        <div class="sala">
+            <img src="auditorio.png">
+            <h3>Auditório</h3>
+            <p>Um espaço amplo e acolhedor, ideal para reuniões e apresentações.</p>
+        </div>
+
+        <div class="sala">
+            <img src="biblioteca.png">
+            <h3>Biblioteca</h3>
+            <p>Ambiente tranquilo para leitura, pesquisas e estudos.</p>
+        </div>
+
+        <div class="sala">
+            <img src="quadra.png">
+            <h3>Quadra de Esportes</h3>
+            <p>Espaço onde acontecem aulas de educação física e jogos escolares.</p>
+        </div>
+        
+        <div class="sala">
+            <img src="sala robotica.png">
+            <h3>Sala de Robótica</h3>
+            <p>Ambiente equipado para montagem de robôs, sensores e projetos tecnológicos.</p>
+        </div>
+
+        <div class="sala">
+            <img src="apoio.png">
+            <h3>Sala de Apoio</h3>
+            <p>Espaço para acompanhamento pedagógico e apoio a alunos com dificuldades.</p>
+        </div>
+
+        <div class="sala">
+            <img src="refeitório.png">
+            <h3>Refeitório</h3>
+            <p>O refeitório é um espaço limpo e organizado onde os alunos fazem suas refeições com conforto.</p>
+        </div>
+
+
+        <div class="sala">
+            <img src="sala pesquisa.png">
+            <h3>Sala de Pesquisa</h3>
+            <p>Local voltado para estudos avançados, leituras e coleta de informações.</p>
+        </div>
+
+
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Escola Estadual Sanico Teles</p>
+    </footer>
+
+</body>
+</html>

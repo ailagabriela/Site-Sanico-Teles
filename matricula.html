@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matrícula - Escola Estadual Sanico Teles</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f7f7f7;
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+        }
+
+
+        header {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #0d47a1;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.3);
+        }
+
+        .logo-redonda {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+            border: 3px solid #ffffff;
+            box-shadow: 0px 4px 8px rgba(0,0,0,0.3);
+            margin-right: 20px;
+        }
+
+        .titulo-escola {
+            margin: 0;
+            font-size: 2em;
+            font-weight: bold;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 10px 0 0 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+            justify-content: center;
+        }
+
+        nav ul li a {
+            color: white;
+            font-weight: bold;
+            text-decoration: none;
+            padding: 8px 14px;
+            border-radius: 8px;
+            transition: 0.3s;
+        }
+
+        nav ul li a:hover {
+            background-color: #1565c0;
+        }
+
+
+        .formulario {
+            max-width: 900px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        h1, h2 {
+            text-align: center;
+        }
+
+        .dados {
+            background: #fff;
+            padding: 20px;
+            border-radius: 14px;
+            box-shadow: 0px 4px 12px rgba(0,0,0,0.15);
+            margin-bottom: 20px;
+        }
+
+        .matricula {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .dados1 {
+            flex: 1 1 260px;
+            display: flex;
+            flex-direction: column;
+        }
+
+        label {
+            font-size: 14px;
+            color: #444;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+
+        input, select, textarea {
+            padding: 8px;
+            border-radius: 5px;
+            border: 1px solid #aaa;
+            font-size: 14px;
+        }
+
+        textarea {
+            min-height: 60px;
+            resize: vertical;
+        }
+
+        button {
+            padding: 12px 18px;
+            width: 100%;
+            border: none;
+            background: #0d47a1;
+            color: white;
+            font-size: 16px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 15px;
+        }
+
+        button:hover {
+            background: #1565c0;
+        }
+
+        footer {
+            background-color: #0d47a1;
+            color: #fff;
+            text-align: center;
+            padding: 12px;
+            margin-top: 40px;
+            font-size: 1em;
+            box-shadow: 0px -3px 10px rgba(0,0,0,0.3);
+        }
+
+
+        @media (max-width: 768px) {
+
+            header {
+                flex-direction: column;
+                padding: 10px;
+            }
+
+            .logo-redonda {
+                margin-right: 0;
+                margin-bottom: 10px;
+                width: 75px;
+                height: 75px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+                gap: 8px;
+                margin-top: 12px;
+            }
+
+            .dados {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <img src="logo sanico.jpg" class="logo-redonda">
+
+    <div class="titulo-header">
+        <h1 class="titulo-escola">Escola Estadual Sanico Teles</h1>
+
+        <nav>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="eventos.html">Eventos</a></li>
+                <li><a href="cursos.html">Cursos</a></li>
+                <li><a href="salas.html">Salas</a></li>
+                <li><a href="calendario.html">Calendário Escolar</a></li>
+                <li><a href="infraestrutura.html">Infraestrutura</a></li>
+                <li><a href="matricula.html">Matrícula</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+
+<div class="formulario">
+    <h1>Formulário de Matrícula 2025</h1>
+
+    <div class="dados">
+        <h2>Dados do Aluno</h2>
+
+        <form action="#" method="POST">
+            <div class="matricula">
+
+                <div class="dados1">
+                    <label>Nome completo</label>
+                    <input type="text" name="nome" required>
+                </div>
+
+                <div class="dados1">
+                    <label>Nome do responsável</label>
+                    <input type="text" name="responsavel" required>
+                </div>
+
+                <div class="dados1">
+                    <label>Data de nascimento</label>
+                    <input type="date" name="nascimento" required>
+                </div>
+
+                <div class="dados1">
+                    <label>CPF do aluno</label>
+                    <input type="text" name="cpfAluno" placeholder="000.000.000-00">
+                </div>
+
+                <div class="dados1">
+                    <label>CPF do responsável</label>
+                    <input type="text" name="cpfResponsavel" placeholder="000.000.000-00">
+                </div>
+
+                <div class="dados1">
+                    <label>RG do aluno</label>
+                    <input type="text" name="rgAluno">
+                </div>
+
+                <div class="dados1">
+                    <label>RG do responsável</label>
+                    <input type="text" name="rgResponsavel">
+                </div>
+
+                <div class="dados1">
+                    <label>Telefone</label>
+                    <input type="tel" name="telefone" placeholder="(00) 91234-5678" required>
+                </div>
+
+                <div class="dados1">
+                    <label>E-mail</label>
+                    <input type="email" name="email">
+                </div>
+
+                <div class="dados1">
+                    <label>Endereço</label>
+                    <input type="text" name="endereco">
+                </div>
+
+                <div class="dados1">
+                    <label>Série / Curso</label>
+                    <select name="serie" required>
+                        <option value="">Selecione...</option>
+                        <option>6º Ano</option>
+                        <option>7º Ano</option>
+                        <option>8º Ano</option>
+                        <option>9º Ano</option>
+                        <option>1ª Série</option>
+                        <option>2ª Série</option>
+                        <option>3ª Série</option>
+                        <option>Ensino Técnico</option>
+                    </select>
+                </div>
+
+                <div class="dados1">
+                    <label>Turno</label>
+                    <select name="turno">
+                        <option value="">Selecione...</option>
+                        <option>Manhã</option>
+                        <option>Tarde</option>
+                        <option>Noite</option>
+                        <option>Integral</option>
+                    </select>
+                </div>
+
+                <div class="dados1">
+                    <label>Data da Matrícula</label>
+                    <input type="date" name="dataMatricula">
+                </div>
+
+                <div class="dados1" style="flex: 1 1 100%;">
+                    <label>Observações</label>
+                    <textarea name="obs" placeholder="Documentos, histórico escolar, etc."></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit">Enviar Matrícula</button>
+        </form>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Escola Estadual Sanico Teles</p>
+</footer>
+
+</body>
+</html>
